@@ -1,4 +1,4 @@
-# Training Planner
+# Currency Converter
 
 **Автор:** Арман Газарян 18 Ставрополь 
 **Вариант:** Currency Converter 
@@ -33,4 +33,4 @@
 git clone https://github.com/yourusername/currency_converter.git
 cd currency_converter
 
-python currency_converter.py
+python main.py
